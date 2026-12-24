@@ -128,7 +128,7 @@ static AblyCodecDecoder readClientOptions = ^AblyFlutterClientOptions*(NSDiction
     READ_VALUE(clientOptions, endpoint, dictionary, TxClientOptions_endpoint);
     READ_BOOL(clientOptions, autoConnect, dictionary, TxClientOptions_autoConnect);
     READ_VALUE(clientOptions, useBinaryProtocol, dictionary, TxClientOptions_useBinaryProtocol);
-    READ_VALUE(clientOptions, queueMessages, dictionary, TxClientOptions_queueMessages);
+    READ_BOOL(clientOptions, queueMessages, dictionary, TxClientOptions_queueMessages);
     READ_VALUE(clientOptions, echoMessages, dictionary, TxClientOptions_echoMessages);
     READ_VALUE(clientOptions, recover, dictionary, TxClientOptions_recover);
     READ_VALUE(clientOptions, idempotentRestPublishing, dictionary, TxClientOptions_idempotentRestPublishing);
